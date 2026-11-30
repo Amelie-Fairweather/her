@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Scholarship Fund — Girls’ Education & College Admissions Support',
   description:
-    'HER scholarship support for girls’ education and college admissions — investing in students, leadership, and youth advocacy for women’s history and gender equity.',
+    'The HER Education Required Scholarship is a $10,000 need- and merit-based award, fundraised by and for students. Applications are open to all high school seniors pursuing higher education.',
   keywords: [
     'college admissions',
     'girls education',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'HER Scholarship Fund — Girls’ Education & College Support',
     description:
-      'Need-based support advancing girls’ education and college opportunity.',
+      'A $10,000 need- and merit-based scholarship, fundraised by and for students. Open to all high school seniors pursuing higher education.',
     url: 'https://www.hereducation.org/scholarship',
   },
 }

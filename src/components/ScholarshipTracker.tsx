@@ -7,7 +7,7 @@ const GOFUNDME_URL =
   'https://www.gofundme.com/f/support-scholarships-and-womens-history-education'
 
 const SHARE_MESSAGE =
-  "Hey! Donate today to the HER Education Required Scholarship Fund — we're raising money for need-based scholarships for high school girls who are advocating for women's history in schools. Every gift helps a young woman pursue higher education while strengthening this student-led movement: https://www.gofundme.com/f/support-scholarships-and-womens-history-education"
+  "Hey! Donate today to the HER Education Required Scholarship — a $10,000 need- and merit-based scholarship fundraised by and for students: https://www.gofundme.com/f/support-scholarships-and-womens-history-education"
 
 type FundStats = {
   raised: number
@@ -129,11 +129,11 @@ export default function ScholarshipTracker({
             HER Education Required Scholarship Fund
           </p>
           <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#7A2454] leading-tight">
-            Help fund scholarships for high school girls
+            Help fund scholarships for high school seniors
           </h3>
           <p className="mt-3 text-sm md:text-base text-gray-700 max-w-xl mx-auto">
-            We&apos;re raising need-based scholarships for HER members. Track our live progress,
-            donate on GoFundMe, or share the campaign with a friend.
+            A $10,000 need- and merit-based scholarship, fundraised by students in the HER Network.
+            Track our live progress, donate on GoFundMe, or share the campaign with a friend.
           </p>
         </div>
 

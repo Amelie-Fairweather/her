@@ -1,15 +1,19 @@
 import Link from 'next/link'
 import ScholarshipTracker from '@/components/ScholarshipTracker'
 import ScholarshipHero from '@/components/ScholarshipHero'
+import ScholarshipConfetti from '@/components/ScholarshipConfetti'
 
 const GOFUNDME_URL =
   'https://www.gofundme.com/f/support-scholarships-and-womens-history-education'
+
+const APPLY_URL = 'https://herscholarship.org'
 
 const INSTAGRAM_URL = 'https://www.instagram.com/her_scholarshipfund/'
 
 export default function ScholarshipPage() {
   return (
     <div className="min-h-screen bg-[#FFFBF3]">
+      <ScholarshipConfetti />
       <ScholarshipHero />
 
       <main className="max-w-4xl mx-auto px-4 py-10 md:py-16">
@@ -29,82 +33,81 @@ export default function ScholarshipPage() {
           </div>
 
           <div className="mb-8 rounded-2xl bg-[#FFF6FB] border border-[#EB89B5]/30 px-5 py-6 md:px-8 md:py-7 text-center">
-            <p className="font-serif text-xl md:text-2xl font-bold text-[#7A2454]">
-              Applications will be launched soon
+            <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.18em] text-[#EB89B5]">
+              Now open
+            </p>
+            <p className="mt-2 font-serif text-xl md:text-2xl font-bold text-[#7A2454]">
+              Applications are open
             </p>
             <p className="mt-2 text-sm md:text-base text-gray-600">
-              Follow along for eligibility details, deadlines, and the moment applications open.
+              Open to all high school seniors pursuing higher education.
             </p>
             <a
-              href={INSTAGRAM_URL}
+              href={APPLY_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center justify-center min-h-[48px] px-6 rounded-none bg-[#EB89B5] text-white text-sm md:text-base font-bold tracking-[0.08em] uppercase shadow-md border-2 border-[#EB89B5] transition-all duration-300 hover:bg-[#7A2454] hover:border-[#7A2454]"
             >
-              Stay updated
+              Apply now
+            </a>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 block text-sm font-semibold text-[#EB89B5] underline-offset-2 hover:underline"
+            >
+              Follow @her_scholarshipfund
             </a>
           </div>
 
           <div className="space-y-5 text-base md:text-lg text-gray-700 leading-relaxed">
             <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#7A2454]">
-              Why this scholarship?
+              What the scholarship is
             </h3>
             <p>
-              HER Education Required is a global, student-led network advocating for women&apos;s
-              history to become a required part of the social studies curriculum. Through student
-              chapters, educational programming, and advocacy initiatives, we empower young people to
-              advance gender equity in education and ensure that women&apos;s contributions are no
-              longer treated as optional history.
+              The{' '}
+              <strong className="text-[#7A2454]">HER Education Required Scholarship</strong> is a{' '}
+              <strong className="text-[#7A2454]">$10,000</strong> need- and merit-based scholarship,
+              fundraised by and for students. The money comes from months of dedicated fundraising
+              and advocacy by students in the HER Network.
             </p>
 
+            <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#7A2454] pt-2">
+              Who can apply
+            </h3>
             <p>
-              To further our mission, we are launching the{' '}
-              <strong className="text-[#7A2454]">HER Education Required Scholarship Fund</strong>,
-              with an initial fundraising goal of{' '}
-              <strong className="text-[#7A2454]">$10,000</strong>. This need-based scholarship is
-              designed to help remove financial barriers to higher education while celebrating the
-              voices and creativity of young women who are already making an impact in their
-              communities.
-            </p>
-
-            <p>
-              The scholarship is open exclusively to{' '}
-              <strong className="text-[#7A2454]">high school juniors and seniors</strong> who are
-              active members of HER Education Required through an existing chapter or by starting one
-              in their school or community. Applicants will submit an original creative work—such as
-              an essay, short story, poem, or visual art piece accompanied by a written artist&apos;s
-              statement—exploring themes related to women&apos;s history, leadership, equality, or
-              social change. Each application must also include a teacher letter of recommendation.
-            </p>
-
-            <p>
-              Financial need will be the primary consideration during selection, with{' '}
+              Applications are open to{' '}
               <strong className="text-[#7A2454]">
-                parent or guardian income serving as the most significant factor
+                all high school seniors pursuing higher education
               </strong>
-              . After reviewing applications, five finalists will be invited to participate in a
-              virtual interview alongside one parent or guardian before the scholarship recipient is
-              selected.
+              . If you are a senior and you are going on to college or another higher-education
+              program, you can apply.
             </p>
 
+            <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#7A2454] pt-2">
+              How applications are read
+            </h3>
             <p>
-              To ensure a thoughtful and equitable review process, applications will be accepted until
-              the published deadline or until{' '}
-              <strong className="text-[#7A2454]">100 applications</strong> have been received,
-              whichever comes first.
+              The application process is straightforward, with preference for students with financial
+              need. Review looks at academics, class rigor, and GPA, along with your responses to
+              short prompts. We also look at your advocacy in school and outside of school.
             </p>
-
             <p>
-              By investing in the HER Education Required Scholarship Fund, donors are doing more than
-              supporting one student&apos;s college education—they are investing in a generation of
-              young women who are actively advocating for educational equity, preserving women&apos;s
-              stories, and creating lasting change in their schools and communities. Every
-              contribution directly expands educational opportunity while strengthening a student-led
-              movement working to make history education more inclusive for future generations.
+              Financial need is blinded from student reviewers and read by an outside, trained
+              third-party adult. Names are kept confidential on the application, so a fellow student
+              will not be the one reading your answers.
             </p>
           </div>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a
+              href={APPLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-none bg-[#7A2454] text-white text-sm md:text-base font-bold tracking-[0.08em] uppercase shadow-md border-2 border-[#7A2454] transition-all duration-300 hover:bg-[#EB89B5] hover:border-[#EB89B5]"
+            >
+              Apply now
+            </a>
             <a
               href={GOFUNDME_URL}
               target="_blank"

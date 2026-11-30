@@ -93,7 +93,10 @@ export default function ScholarshipHero() {
                 Scholarship Fund
               </h1>
               <p className="text-base md:text-lg text-gray-700 max-w-2xl">
-                Need-based scholarships for high school girls in the HER network
+                A $10,000 need- and merit-based scholarship for high school seniors pursuing higher education
+              </p>
+              <p className="mt-3 text-sm md:text-base font-bold uppercase tracking-[0.14em] text-[#EB89B5]">
+                Applications are open
               </p>
             </div>
           </div>
