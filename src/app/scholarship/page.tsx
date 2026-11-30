@@ -14,9 +14,14 @@ export default function ScholarshipPage() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#FFFBF3]">
       <ScholarshipConfetti />
-      <p className="relative z-20 bg-[#7A2454] px-4 py-6 text-center font-serif text-3xl font-bold leading-tight text-white md:py-8 md:text-5xl">
-        First round applications due January twentieth, 2027.
-      </p>
+      <div className="relative z-20 bg-[#7A2454] px-4 py-8 text-center text-white md:py-12">
+        <p className="font-serif text-4xl font-bold leading-tight md:text-6xl">
+          The scholarship fund is open!
+        </p>
+        <p className="mt-3 font-serif text-2xl font-bold leading-tight md:text-4xl">
+          First round applications due January 20th, 2027.
+        </p>
+      </div>
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <span className="scholarship-float absolute left-[6%] top-24 text-3xl text-[#EB89B5]" style={{ ['--spin' as string]: '-12deg' }}>♥</span>
         <span className="scholarship-float absolute right-[8%] top-40 text-2xl text-[#F4A9C4]" style={{ ['--spin' as string]: '10deg', animationDelay: '0.6s' }}>★</span>
@@ -43,11 +48,11 @@ export default function ScholarshipPage() {
           </div>
 
           <div className="mb-8 rounded-2xl bg-[#FFF6FB] border border-[#EB89B5]/30 px-5 py-6 md:px-8 md:py-7 text-center">
-            <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.18em] text-[#EB89B5]">
-              Now open
+            <p className="font-serif text-3xl md:text-5xl font-bold leading-tight text-[#7A2454]">
+              The scholarship fund is open!
             </p>
-            <p className="mt-2 font-serif text-xl md:text-2xl font-bold text-[#7A2454]">
-              Applications are open
+            <p className="mt-3 text-base md:text-xl font-bold text-[#EB89B5]">
+              First round applications due January 20th, 2027.
             </p>
             <p className="mt-2 text-sm md:text-base text-gray-600">
               Open to all high school seniors pursuing higher education.

@@ -125,6 +125,9 @@ export default function ScholarshipTracker({
     <section className="mt-10 md:mt-14 max-w-3xl mx-auto px-2 md:px-0">
       <div className="rounded-[2rem] border-2 border-[#EB89B5]/40 bg-white/90 shadow-lg shadow-[#EB89B5]/15 px-6 py-8 md:px-10 md:py-10">
         <div className="text-center mb-6 md:mb-8">
+          <p className="font-serif text-3xl md:text-5xl font-bold leading-tight text-[#7A2454] mb-3">
+            The scholarship fund is open!
+          </p>
           <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.18em] text-[#EB89B5] mb-2">
             HER Education Required Scholarship Fund
           </p>
@@ -190,7 +193,7 @@ export default function ScholarshipTracker({
 
         {showDetailsLink ? (
           <p className="mt-5 text-center text-sm text-gray-600">
-            Learn more about eligibility and how to apply on our{' '}
+            The scholarship fund is open! Learn more about eligibility and how to apply on our{' '}
             <Link href="/scholarship" className="font-semibold text-[#EB89B5] underline-offset-2 hover:underline">
               Scholarship Fund page
             </Link>

@@ -89,14 +89,17 @@ export default function ScholarshipHero() {
               <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.18em] text-[#EB89B5] mb-2">
                 HER Education Required
               </p>
-              <h1 className="font-serif text-3xl md:text-5xl font-bold text-[#7A2454] mb-2 leading-tight">
+              <p className="scholarship-pop font-serif text-3xl md:text-5xl font-bold leading-tight text-[#7A2454]">
+                The scholarship fund is open!
+              </p>
+              <h1 className="mt-2 font-serif text-3xl md:text-5xl font-bold text-[#7A2454] mb-2 leading-tight">
                 Scholarship Fund
               </h1>
               <p className="text-base md:text-lg text-gray-700 max-w-2xl">
                 A $10,000 need- and merit-based scholarship for high school seniors pursuing higher education
               </p>
-              <p className="scholarship-pop mt-3 inline-block text-sm md:text-base font-bold uppercase tracking-[0.14em] text-[#EB89B5]">
-                Applications are open
+              <p className="mt-3 text-base md:text-xl font-bold text-[#EB89B5]">
+                First round applications due January 20th, 2027.
               </p>
             </div>
           </div>
