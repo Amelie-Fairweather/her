@@ -112,6 +112,18 @@ export default function HomeParallaxHero() {
         <ImpactStats />
       </div>
 
+      <Link
+        href="/scholarship"
+        className="relative z-20 block bg-[#7A2454] px-4 py-8 text-center text-white transition-colors hover:bg-[#EB89B5] md:py-12"
+      >
+        <p className="font-serif text-4xl font-bold leading-tight md:text-6xl">
+          The scholarship fund is open!
+        </p>
+        <p className="mt-3 font-serif text-2xl font-bold leading-tight md:text-4xl">
+          First round applications due January 20th, 2027.
+        </p>
+      </Link>
+
       <div className="relative z-20 max-w-7xl mx-auto px-4 md:px-6 bg-[#FFFBF3]">
         <div
           ref={missionRef}

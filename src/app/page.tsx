@@ -10,17 +10,6 @@ import HistoryByHerImpactStats from '@/components/HistoryByHerImpactStats'
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#FFFBF3] overflow-x-hidden">
-      <Link
-        href="/scholarship"
-        className="relative z-50 block bg-[#EB89B5] px-4 py-8 text-center text-white transition-colors hover:bg-[#7A2454] md:py-12"
-      >
-        <p className="font-serif text-4xl font-bold leading-tight md:text-6xl">
-          The scholarship fund is open!
-        </p>
-        <p className="mt-3 text-lg font-bold md:text-2xl">
-          First round applications due January 20th, 2027.
-        </p>
-      </Link>
       <HistoryByHerAnnouncement />
       <HomeParallaxHero />
 
