@@ -14,6 +14,9 @@ export default function ScholarshipPage() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#FFFBF3]">
       <ScholarshipConfetti />
+      <p className="relative z-20 bg-[#7A2454] px-4 py-6 text-center font-serif text-3xl font-bold leading-tight text-white md:py-8 md:text-5xl">
+        First round applications due January twentieth, 2027.
+      </p>
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <span className="scholarship-float absolute left-[6%] top-24 text-3xl text-[#EB89B5]" style={{ ['--spin' as string]: '-12deg' }}>♥</span>
         <span className="scholarship-float absolute right-[8%] top-40 text-2xl text-[#F4A9C4]" style={{ ['--spin' as string]: '10deg', animationDelay: '0.6s' }}>★</span>
