@@ -502,6 +502,79 @@ body {
   animation: bulletin-twinkle 2.6s ease-in-out infinite;
 }
 
+@keyframes scholarship-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--spin, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--spin, 0deg));
+  }
+}
+
+@keyframes scholarship-pop {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes scholarship-glow {
+  0%,
+  100% {
+    box-shadow: 0 10px 24px rgba(235, 137, 181, 0.35);
+  }
+  50% {
+    box-shadow: 0 16px 36px rgba(122, 36, 84, 0.35);
+  }
+}
+
+@keyframes scholarship-word {
+  0%,
+  100% {
+    transform: rotate(var(--tilt, -2deg)) translateY(0);
+  }
+  50% {
+    transform: rotate(calc(var(--tilt, -2deg) * -1)) translateY(-8px);
+  }
+}
+
+.scholarship-float {
+  animation: scholarship-float 4.8s ease-in-out infinite;
+}
+
+.scholarship-pop {
+  animation: scholarship-pop 2.2s ease-in-out infinite;
+}
+
+.scholarship-apply {
+  min-height: 76px;
+  padding: 0.9rem 2.75rem;
+  font-size: 1.35rem;
+  letter-spacing: 0.14em;
+  animation: scholarship-glow 2.2s ease-in-out infinite, scholarship-pop 2.2s ease-in-out infinite;
+}
+
+.scholarship-apply:hover {
+  animation: none;
+  transform: scale(1.06) rotate(-1deg);
+}
+
+.scholarship-word {
+  animation: scholarship-word 3.4s ease-in-out infinite;
+}
+
+.scholarship-word:nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+.scholarship-word:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
 @media (max-width: 639px) {
   .bulletin-note:hover,
   .bulletin-note:focus-within {
@@ -538,6 +611,13 @@ body {
   }
 
   .bulletin-bulb {
+    animation: none;
+  }
+
+  .scholarship-float,
+  .scholarship-pop,
+  .scholarship-apply,
+  .scholarship-word {
     animation: none;
   }
 }

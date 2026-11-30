@@ -12,11 +12,18 @@ const INSTAGRAM_URL = 'https://www.instagram.com/her_scholarshipfund/'
 
 export default function ScholarshipPage() {
   return (
-    <div className="min-h-screen bg-[#FFFBF3]">
+    <div className="relative min-h-screen overflow-hidden bg-[#FFFBF3]">
       <ScholarshipConfetti />
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        <span className="scholarship-float absolute left-[6%] top-24 text-3xl text-[#EB89B5]" style={{ ['--spin' as string]: '-12deg' }}>♥</span>
+        <span className="scholarship-float absolute right-[8%] top-40 text-2xl text-[#F4A9C4]" style={{ ['--spin' as string]: '10deg', animationDelay: '0.6s' }}>★</span>
+        <span className="scholarship-float absolute left-[12%] top-[46%] text-xl text-[#EB89B5]/70" style={{ animationDelay: '1.1s' }}>♥</span>
+        <span className="scholarship-float absolute right-[5%] top-[62%] text-3xl text-[#F8C4D6]" style={{ ['--spin' as string]: '8deg', animationDelay: '0.3s' }}>★</span>
+        <span className="scholarship-float absolute left-[4%] bottom-24 text-2xl text-[#EB89B5]" style={{ animationDelay: '0.9s' }}>♥</span>
+      </div>
       <ScholarshipHero />
 
-      <main className="max-w-4xl mx-auto px-4 py-10 md:py-16">
+      <main className="relative z-10 max-w-4xl mx-auto px-4 py-10 md:py-16">
         <section className="bg-white rounded-2xl shadow-lg p-6 md:p-10 mb-10">
           <div className="group relative inline-flex flex-col gap-1 pb-4 mb-6">
             <p className="text-sm md:text-base font-semibold uppercase tracking-[0.18em] text-[#EB89B5]">
@@ -46,7 +53,7 @@ export default function ScholarshipPage() {
               href={APPLY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center justify-center min-h-[48px] px-6 rounded-none bg-[#EB89B5] text-white text-sm md:text-base font-bold tracking-[0.08em] uppercase shadow-md border-2 border-[#EB89B5] transition-all duration-300 hover:bg-[#7A2454] hover:border-[#7A2454]"
+              className="scholarship-apply mt-6 inline-flex items-center justify-center rounded-full bg-[#EB89B5] text-white font-bold uppercase border-2 border-[#EB89B5] transition-colors duration-300 hover:bg-[#7A2454] hover:border-[#7A2454] md:text-2xl"
             >
               Apply now
             </a>
@@ -99,12 +106,48 @@ export default function ScholarshipPage() {
             </p>
           </div>
 
+          <section className="mt-10 rounded-3xl bg-[#FFF6FB] border border-[#EB89B5]/30 px-5 py-7 md:px-8 md:py-9">
+            <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.18em] text-[#EB89B5]">
+              For your application
+            </p>
+            <h3 className="mt-2 font-serif text-2xl md:text-3xl font-bold text-[#7A2454]">
+              What we recommend
+            </h3>
+            <ul className="mt-5 flex flex-wrap gap-3">
+              {['Honesty', 'Creativity', 'Passion'].map((word) => (
+                <li
+                  key={word}
+                  className="scholarship-word rounded-2xl bg-white px-4 py-2 font-serif text-xl md:text-2xl font-bold text-[#EB89B5] shadow-sm"
+                  style={{ ['--tilt' as string]: word === 'Creativity' ? '2deg' : '-2deg' }}
+                >
+                  {word}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-5 space-y-4 text-base md:text-lg text-gray-700 leading-relaxed">
+              <p>
+                We are looking for students who show a real understanding of the importance of
+                women&apos;s history in the social studies curriculum, as well as an understanding of
+                the history. We are also looking for nuanced minds and thinkers who have interesting
+                things to say!
+              </p>
+              <p className="font-serif text-xl md:text-2xl font-bold text-[#7A2454]">
+                <span className="scholarship-word inline-block" style={{ ['--tilt' as string]: '-1deg' }}>Make us laugh,</span>{' '}
+                <span className="scholarship-word inline-block text-[#EB89B5]" style={{ ['--tilt' as string]: '1.5deg' }}>make us cry,</span>{' '}
+                <span className="scholarship-word inline-block" style={{ ['--tilt' as string]: '-2deg' }}>make us angry!</span>
+              </p>
+              <p>
+                Remember, your application is being read by a human. We want the real you!
+              </p>
+            </div>
+          </section>
+
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
               href={APPLY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center min-h-[52px] px-6 rounded-none bg-[#7A2454] text-white text-sm md:text-base font-bold tracking-[0.08em] uppercase shadow-md border-2 border-[#7A2454] transition-all duration-300 hover:bg-[#EB89B5] hover:border-[#EB89B5]"
+              className="scholarship-apply inline-flex items-center justify-center rounded-full bg-[#7A2454] text-white font-bold uppercase border-2 border-[#7A2454] transition-colors duration-300 hover:bg-[#EB89B5] hover:border-[#EB89B5] md:text-2xl"
             >
               Apply now
             </a>
