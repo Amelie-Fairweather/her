@@ -161,4 +161,12 @@ export const herChapters: HerChapter[] = [
     lat: 44.1355,
     lng: -73.094,
   },
+  {
+    id: 'bayside',
+    name: 'Bayside High School',
+    city: 'Bayside',
+    state: 'NY',
+    lat: 40.7712053,
+    lng: -73.7810468,
+  },
 ]
