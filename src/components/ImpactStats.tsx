@@ -16,7 +16,7 @@ const impactStats = [
     detail: 'Across the United States and growing',
   },
   {
-    value: 10,
+    value: 11,
     suffix: '',
     label: 'Countries',
     detail: 'An expanding international network',

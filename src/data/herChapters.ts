@@ -169,4 +169,12 @@ export const herChapters: HerChapter[] = [
     lat: 40.7712053,
     lng: -73.7810468,
   },
+  {
+    id: 'manarat-dhaka',
+    name: 'Manarat Dhaka International School and College',
+    city: 'Dhaka',
+    state: 'Bangladesh',
+    lat: 23.7906803,
+    lng: 90.4208025,
+  },
 ]
