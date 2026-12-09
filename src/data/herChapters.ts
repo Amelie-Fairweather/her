@@ -177,4 +177,28 @@ export const herChapters: HerChapter[] = [
     lat: 23.7906803,
     lng: 90.4208025,
   },
+  {
+    id: 'adlai-stevenson',
+    name: 'Adlai E. Stevenson High School',
+    city: 'Lincolnshire',
+    state: 'IL',
+    lat: 42.1894,
+    lng: -87.9089,
+  },
+  {
+    id: 'neuqua-valley',
+    name: 'Neuqua Valley High School',
+    city: 'Naperville',
+    state: 'IL',
+    lat: 41.6895,
+    lng: -88.2039,
+  },
+  {
+    id: 'uiuc',
+    name: 'University of Illinois Urbana-Champaign',
+    city: 'Urbana-Champaign',
+    state: 'IL',
+    lat: 40.102,
+    lng: -88.2272,
+  },
 ]

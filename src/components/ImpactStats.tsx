@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 
 const impactStats = [
   {
-    value: 115,
+    value: 118,
     suffix: '+',
     label: 'Chapters',
     detail: 'Student-led clubs in schools worldwide',
