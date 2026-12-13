@@ -26,10 +26,7 @@ export default function HistoryByHerAnnouncement() {
             className="group flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-4"
           >
             <p className="text-xs sm:text-sm font-semibold leading-snug text-white/95 group-hover:text-white">
-              <span className="uppercase tracking-[0.16em] text-[#FFD7E9] text-[10px] block sm:inline sm:mr-2 mb-0.5 sm:mb-0">
-                New
-              </span>
-              Ask Me Anything opportunity — Cliff Burrows, former President of Starbucks
+              Past Ask Me Anything — Cliff Burrows, former President of Starbucks
             </p>
             <span className="inline-flex shrink-0 items-center justify-center rounded-none border-2 border-white/80 bg-transparent px-4 py-1.5 text-[11px] md:text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors group-hover:bg-white group-hover:text-[#7A2454]">
               Learn more
