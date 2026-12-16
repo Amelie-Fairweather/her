@@ -1,6 +1,6 @@
 import Link from 'next/link'
-import ScholarshipTracker from '@/components/ScholarshipTracker'
 import ScholarshipHero from '@/components/ScholarshipHero'
+import ScholarshipOpportunityPopup from '@/components/ScholarshipOpportunityPopup'
 import ScholarshipConfetti from '@/components/ScholarshipConfetti'
 
 const GOFUNDME_URL =
@@ -175,9 +175,8 @@ export default function ScholarshipPage() {
             </Link>
           </div>
         </section>
-
-        <ScholarshipTracker showDetailsLink={false} />
       </main>
+      <ScholarshipOpportunityPopup />
     </div>
   )
 }
