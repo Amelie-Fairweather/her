@@ -100,8 +100,11 @@ export default function HomeParallaxHero() {
               </a>
               <Link
                 href="/documentary"
-                className="text-sm text-white/90 underline-offset-4 hover:text-white hover:underline transition-colors"
+                className="group mt-1 inline-flex items-center gap-3 rounded-full border border-white/80 bg-white/15 px-4 py-2 text-sm font-bold uppercase tracking-[0.18em] text-white shadow-[0_0_24px_rgba(255,255,255,0.25)] backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-[#7A2454] hover:shadow-[0_0_32px_rgba(255,255,255,0.55)]"
               >
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-xs text-[#EB89B5] transition-colors group-hover:bg-[#7A2454] group-hover:text-white">
+                  ▶
+                </span>
                 Learn more
               </Link>
             </div>

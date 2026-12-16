@@ -575,6 +575,25 @@ body {
   animation-delay: 0.5s;
 }
 
+@keyframes documentary-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.documentary-rise {
+  animation: documentary-rise 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.documentary-rise-late {
+  animation-delay: 0.28s;
+}
+
 @media (max-width: 639px) {
   .bulletin-note:hover,
   .bulletin-note:focus-within {
@@ -617,7 +636,8 @@ body {
   .scholarship-float,
   .scholarship-pop,
   .scholarship-apply,
-  .scholarship-word {
+  .scholarship-word,
+  .documentary-rise {
     animation: none;
   }
 }
