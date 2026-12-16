@@ -72,6 +72,23 @@ export default function Home() {
             </div>
           </Link>
 
+          <Link href="/documentary" className="group">
+            <div className="relative bg-white/95 rounded-2xl shadow-[0_16px_40px_-24px_rgba(122,36,84,0.35)] p-6 md:p-10 text-center hover:shadow-[0_24px_50px_-20px_rgba(122,36,84,0.4)] transition-all duration-300 transform hover:-translate-y-2 border border-[#EB89B5]/15 hover:border-[#EB89B5]/45 h-[240px] md:h-[320px] flex flex-col justify-center">
+              <span className="absolute top-3 right-3 md:top-4 md:right-4 text-[10px] md:text-xs font-bold uppercase tracking-[0.18em] text-[#EB89B5]">
+                New
+              </span>
+              <div className="w-14 h-14 md:w-20 md:h-20 bg-[#FFD7E9] rounded-full flex items-center justify-center mx-auto mb-4 md:mb-5 group-hover:bg-[#EB89B5] transition-colors">
+                <svg className="w-7 h-7 md:w-10 md:h-10 text-[#EB89B5] group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 className="text-base md:text-2xl font-bold text-gray-800 mb-2 md:mb-3">Student documentary</h3>
+              <p className="text-sm md:text-lg font-bold text-[#7A2454] group-hover:text-[#EB89B5] leading-snug px-1">
+                Learn more
+              </p>
+            </div>
+          </Link>
+
           <Link href="/media" className="group">
             <div className="bg-white/95 rounded-2xl shadow-[0_16px_40px_-24px_rgba(122,36,84,0.35)] p-6 md:p-10 text-center hover:shadow-[0_24px_50px_-20px_rgba(122,36,84,0.4)] transition-all duration-300 transform hover:-translate-y-2 border border-[#EB89B5]/15 hover:border-[#EB89B5]/45 h-[240px] md:h-[320px] flex flex-col justify-center">
               <div className="w-14 h-14 md:w-20 md:h-20 bg-[#FFD7E9] rounded-full flex items-center justify-center mx-auto mb-4 md:mb-5 group-hover:bg-[#EB89B5] transition-colors">

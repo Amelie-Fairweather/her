@@ -98,6 +98,12 @@ export default function HomeParallaxHero() {
               >
                 Explore chapters around the world
               </a>
+              <Link
+                href="/documentary"
+                className="text-sm text-white/90 underline-offset-4 hover:text-white hover:underline transition-colors"
+              >
+                Learn more
+              </Link>
             </div>
           </div>
 

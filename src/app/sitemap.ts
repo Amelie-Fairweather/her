@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/involved',
     '/apply',
     '/media',
+    '/documentary',
     '/ama',
     '/events',
     '/scholarship',

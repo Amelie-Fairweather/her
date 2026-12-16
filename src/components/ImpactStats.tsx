@@ -22,9 +22,9 @@ const impactStats = [
     detail: 'An expanding international network',
   },
   {
-    value: 2000,
+    value: 3000,
     suffix: '+',
-    label: 'Youth volunteers',
+    label: 'Members',
     detail: 'Students advocating for women’s history',
   },
 ]

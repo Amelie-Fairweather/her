@@ -20,19 +20,6 @@ export default function HistoryByHerAnnouncement() {
           </Link>
         </div>
         <HistoryByHerImpactStats variant="banner" />
-        <div className="w-full max-w-3xl border-t border-white/20 pt-3 sm:pt-3.5">
-          <Link
-            href="/ama#cliff-burrows"
-            className="group flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-4"
-          >
-            <p className="text-xs sm:text-sm font-semibold leading-snug text-white/95 group-hover:text-white">
-              Past Ask Me Anything — Cliff Burrows, former President of Starbucks
-            </p>
-            <span className="inline-flex shrink-0 items-center justify-center rounded-none border-2 border-white/80 bg-transparent px-4 py-1.5 text-[11px] md:text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors group-hover:bg-white group-hover:text-[#7A2454]">
-              Learn more
-            </span>
-          </Link>
-        </div>
       </div>
     </div>
   )
