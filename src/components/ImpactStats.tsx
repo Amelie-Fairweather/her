@@ -178,7 +178,7 @@ export default function ImpactStats() {
   return (
     <section
       ref={sectionRef}
-      className="relative z-10 w-full mt-0 mb-8 md:mb-12 overflow-visible bg-transparent"
+      className="relative z-10 w-full mt-0 mb-16 md:mb-28 overflow-visible bg-transparent"
     >
       <div
         className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-[#EB89B5]/20 blur-3xl"
